@@ -1,0 +1,105 @@
+{
+    "format":  1,
+    "mods":  {
+                 "astral":  {
+                                "name":  "Astral",
+                                "description":  "Astral project into a creative copy of your survival world. Changes there are stored separately and shown in survival as a build guide when you return to your body.",
+                                "side":  "both",
+                                "versions":  [
+                                                 {
+                                                     "version":  "0.5.2",
+                                                     "minecraft":  [
+                                                                       "26.3"
+                                                                   ],
+                                                     "file":  "astral-0.5.2.jar",
+                                                     "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/astral-0.5.2.jar",
+                                                     "sha256":  "eeffbfe1433116414615ce151e93130f23206e07f535cd080a0fa0b725b635b5",
+                                                     "size":  2571065,
+                                                     "side":  "both",
+                                                     "depends":  {
+                                                                     "fabricloader":  "\u003e=0.19.0",
+                                                                     "minecraft":  "~26.3",
+                                                                     "fabric-api":  "*",
+                                                                     "jakmods":  "\u003e=0.1.4"
+                                                                 },
+                                                     "released":  "2026-12-06"
+                                                 }
+                                             ]
+                            },
+                 "chunksync":  {
+                                   "name":  "ChunkSync",
+                                   "description":  "Keeps flying machines whole across chunk loading: machine clock, group start, machine links. Server side; part of JakMods.",
+                                   "side":  "server",
+                                   "versions":  [
+                                                    {
+                                                        "version":  "0.1.1",
+                                                        "minecraft":  [
+                                                                          "26.3"
+                                                                      ],
+                                                        "file":  "chunksync-0.1.1.jar",
+                                                        "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/chunksync-0.1.1.jar",
+                                                        "sha256":  "48725a3f2fcc1ea984ff6af3bcb4e67993e1e7fb4fd241805522d9663786c45b",
+                                                        "size":  225482,
+                                                        "side":  "server",
+                                                        "depends":  {
+                                                                        "fabricloader":  "\u003e=0.19.0",
+                                                                        "minecraft":  "~26.3",
+                                                                        "fabric-api":  "*",
+                                                                        "jakmods":  "\u003e=0.1.4"
+                                                                    },
+                                                        "released":  "2026-12-06"
+                                                    }
+                                                ]
+                               },
+                 "jakbak":  {
+                                "name":  "JakBak",
+                                "description":  "Automatic world backups on a schedule (every few hours or at set times), as zip files in a folder of your choice, such as a NAS. Dedicated servers and, when switched on, singleplayer worlds. Part of JakMods.",
+                                "side":  "both",
+                                "versions":  [
+                                                 {
+                                                     "version":  "0.1.0",
+                                                     "minecraft":  [
+                                                                       "26.3"
+                                                                   ],
+                                                     "file":  "jakbak-0.1.0.jar",
+                                                     "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/jakbak-0.1.0.jar",
+                                                     "sha256":  "fe1afa48f209db86aa918944c786a5554931d28cbaac81638ddc281ceb3acfea",
+                                                     "size":  272575,
+                                                     "side":  "both",
+                                                     "depends":  {
+                                                                     "fabricloader":  "\u003e=0.19.0",
+                                                                     "minecraft":  "~26.3",
+                                                                     "fabric-api":  "*",
+                                                                     "jakmods":  "\u003e=0.1.3"
+                                                                 },
+                                                     "released":  "2026-12-06"
+                                                 }
+                                             ]
+                            },
+                 "qualitymod":  {
+                                    "name":  "QualityMod",
+                                    "description":  "Inventory quality-of-life tools: item search and same-item highlight, sort into shulker boxes, select \u0026 sort with undo, hand restock (also out of shulker boxes), pick from shulker boxes. Part of JakMods.",
+                                    "side":  "both",
+                                    "versions":  [
+                                                     {
+                                                         "version":  "0.1.1",
+                                                         "minecraft":  [
+                                                                           "26.3"
+                                                                       ],
+                                                         "file":  "qualitymod-0.1.1.jar",
+                                                         "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/qualitymod-0.1.1.jar",
+                                                         "sha256":  "dd47d665d21d4946cc12f5fee2a2b25c611c707b577197fbe4239b6cb6768111",
+                                                         "size":  364897,
+                                                         "side":  "both",
+                                                         "depends":  {
+                                                                         "fabricloader":  "\u003e=0.19.0",
+                                                                         "minecraft":  "~26.3",
+                                                                         "fabric-api":  "*",
+                                                                         "jakmods":  "\u003e=0.1.4"
+                                                                     },
+                                                         "released":  "2026-12-06"
+                                                     }
+                                                 ]
+                                }
+             }
+}
