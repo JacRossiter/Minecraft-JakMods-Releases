@@ -23,6 +23,24 @@
                                                                      "jakmods":  "\u003e=0.1.4"
                                                                  },
                                                      "released":  "2026-12-06"
+                                                 },
+                                                 {
+                                                     "version":  "0.5.3",
+                                                     "minecraft":  [
+                                                                       "26.3"
+                                                                   ],
+                                                     "file":  "astral-0.5.3.jar",
+                                                     "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/astral-0.5.3.jar",
+                                                     "sha256":  "806c72efb3d8e4a6a4b8c917546589369b536d327ed770ccaa708a14a32d0b6a",
+                                                     "size":  2580737,
+                                                     "side":  "both",
+                                                     "depends":  {
+                                                                     "fabricloader":  "\u003e=0.19.0",
+                                                                     "minecraft":  "~26.3",
+                                                                     "fabric-api":  "*",
+                                                                     "jakmods":  "\u003e=0.1.4"
+                                                                 },
+                                                     "released":  "2026-12-08"
                                                  }
                                              ]
                             },
