@@ -170,6 +170,24 @@
                                                                          "jakmods":  "\u003e=0.1.4"
                                                                      },
                                                          "released":  "2026-12-06"
+                                                     },
+                                                     {
+                                                         "version":  "0.1.2",
+                                                         "minecraft":  [
+                                                                           "26.3"
+                                                                       ],
+                                                         "file":  "qualitymod-0.1.2.jar",
+                                                         "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/qualitymod-0.1.2.jar",
+                                                         "sha256":  "e9e5cd281359575389ff25efe84a0ce33f9184ca58ca4885563068c8c6cfd6fd",
+                                                         "size":  365383,
+                                                         "side":  "both",
+                                                         "depends":  {
+                                                                         "fabricloader":  "\u003e=0.19.0",
+                                                                         "minecraft":  "~26.3",
+                                                                         "fabric-api":  "*",
+                                                                         "jakmods":  "\u003e=0.1.4"
+                                                                     },
+                                                         "released":  "2026-12-09"
                                                      }
                                                  ]
                                 }
