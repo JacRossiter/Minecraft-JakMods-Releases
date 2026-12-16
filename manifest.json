@@ -131,6 +131,24 @@
                                                                      "jakmods":  "\u003e=0.2.0"
                                                                  },
                                                      "released":  "2026-12-16"
+                                                 },
+                                                 {
+                                                     "version":  "0.6.1",
+                                                     "minecraft":  [
+                                                                       "26.3"
+                                                                   ],
+                                                     "file":  "astral-0.6.1.jar",
+                                                     "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/astral-0.6.1.jar",
+                                                     "sha256":  "5275bfd1b15d8c6054b0fa5a30ece6bfb146c9205f2176c1ae192e16a95ee35a",
+                                                     "size":  2619794,
+                                                     "side":  "both",
+                                                     "depends":  {
+                                                                     "fabricloader":  "\u003e=0.19.0",
+                                                                     "minecraft":  "~26.3",
+                                                                     "fabric-api":  "*",
+                                                                     "jakmods":  "\u003e=0.2.0"
+                                                                 },
+                                                     "released":  "2026-12-16"
                                                  }
                                              ]
                             },
@@ -199,6 +217,24 @@
                                                                      "jakmods":  "\u003e=0.2.0"
                                                                  },
                                                      "released":  "2026-12-16"
+                                                 },
+                                                 {
+                                                     "version":  "0.2.2",
+                                                     "minecraft":  [
+                                                                       "26.3"
+                                                                   ],
+                                                     "file":  "jakbak-0.2.2.jar",
+                                                     "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/jakbak-0.2.2.jar",
+                                                     "sha256":  "271041857fc7fd71fbf708c7260cb989ca75985bdc922cfb62ee022ad8979495",
+                                                     "size":  351677,
+                                                     "side":  "both",
+                                                     "depends":  {
+                                                                     "fabricloader":  "\u003e=0.19.0",
+                                                                     "minecraft":  "~26.3",
+                                                                     "fabric-api":  "*",
+                                                                     "jakmods":  "\u003e=0.2.0"
+                                                                 },
+                                                     "released":  "2026-12-16"
                                                  }
                                              ]
                             },
@@ -252,6 +288,24 @@
                                                          "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/qualitymod-0.1.5.jar",
                                                          "sha256":  "ff48b6e0362f0c5484e18e4cd829d6c3a94b8dfd996fabee421ddbc16dd79a3d",
                                                          "size":  505489,
+                                                         "side":  "both",
+                                                         "depends":  {
+                                                                         "fabricloader":  "\u003e=0.19.0",
+                                                                         "minecraft":  "~26.3",
+                                                                         "fabric-api":  "*",
+                                                                         "jakmods":  "\u003e=0.2.0"
+                                                                     },
+                                                         "released":  "2026-12-16"
+                                                     },
+                                                     {
+                                                         "version":  "0.1.6",
+                                                         "minecraft":  [
+                                                                           "26.3"
+                                                                       ],
+                                                         "file":  "qualitymod-0.1.6.jar",
+                                                         "url":  "https://raw.githubusercontent.com/JacRossiter/Minecraft-JakMods-Releases/main/qualitymod-0.1.6.jar",
+                                                         "sha256":  "3753f8c214129b4a8b660e15d33427f9acd0156f9ca5e070977f9f56bb3c56e5",
+                                                         "size":  506806,
                                                          "side":  "both",
                                                          "depends":  {
                                                                          "fabricloader":  "\u003e=0.19.0",
